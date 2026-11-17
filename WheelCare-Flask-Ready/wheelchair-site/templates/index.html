@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Request and manage wheelchair rentals at General Hospital.">
+  <title>WheelCare | Hospital Wheelchair Rentals</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="{{ url_for('home') }}" aria-label="WheelCare home"><span class="brand-icon" aria-hidden="true">✚</span><span>Wheel<span class="brand-accent">Care</span><small>GENERAL HOSPITAL</small></span></a>
+      <nav aria-label="Main navigation" class="nav-links"><a href="#about">About</a><a href="#how-it-works">How it works</a><a href="#contact">Contact</a></nav>
+      <div class="auth-actions"><a class="btn btn-outline" href="{{ url_for('login') }}">Log in</a><a class="btn btn-primary" href="{{ url_for('register') }}">Register <span aria-hidden="true">→</span></a></div>
+    </div>
+  </header>
+  <main>
+    <section class="hero" id="about"><div class="container hero-grid">
+      <div class="hero-copy"><span class="eyebrow">HOSPITAL MOBILITY SERVICES</span><h1>Making mobility <span>easier for everyone.</span></h1><p>Welcome to WheelCare, General Hospital's wheelchair rental service. Browse available wheelchairs, request the support you need, and track your rental—all in one simple place.</p><div class="hero-actions"><a class="btn btn-primary btn-large" href="{{ url_for('register') }}">Get started <span aria-hidden="true">→</span></a><a class="btn btn-light btn-large" href="#how-it-works">How it works</a></div><div class="hero-note"><span aria-hidden="true">✓</span> A simple, secure service for hospital patients</div></div>
+      <div class="hero-art" role="img" aria-label="Illustration of a wheelchair in a calm hospital setting"><div class="art-window"></div><div class="art-floor"></div><svg class="wheelchair" viewBox="0 0 430 370" aria-hidden="true"><ellipse cx="225" cy="333" rx="170" ry="18" fill="#b7d4da" opacity=".4"/><circle cx="264" cy="251" r="76" fill="#eaf7f8" stroke="#286e7c" stroke-width="15"/><circle cx="264" cy="251" r="15" fill="#286e7c"/><circle cx="105" cy="297" r="27" fill="#eaf7f8" stroke="#286e7c" stroke-width="10"/><path d="M118 65 L154 205 Q157 219 174 219 H258" fill="none" stroke="#184d5c" stroke-width="19" stroke-linecap="round" stroke-linejoin="round"/><path d="M110 63 H145" stroke="#184d5c" stroke-width="16" stroke-linecap="round"/><path d="M154 202 L109 297" fill="none" stroke="#184d5c" stroke-width="12" stroke-linecap="round"/><path d="M153 202 H260" stroke="#4babb0" stroke-width="23" stroke-linecap="round"/><path d="M256 210 L286 276" stroke="#184d5c" stroke-width="12" stroke-linecap="round"/><path d="M158 213 L169 242 H215" fill="none" stroke="#184d5c" stroke-width="10" stroke-linecap="round"/><rect x="120" y="107" width="28" height="93" rx="12" fill="#4babb0" transform="rotate(-13 134 154)"/></svg><div class="art-badge"><span class="badge-check">✓</span><span><strong>Here to help</strong><small>Comfort and care, every step</small></span></div></div>
+    </div></section>
+    <section class="how-section" id="how-it-works"><div class="container"><div class="section-heading"><span class="eyebrow">SIMPLE FROM START TO FINISH</span><h2>How WheelCare works</h2><p>Requesting a wheelchair is straightforward.</p></div><div class="steps"><article class="step"><div class="step-icon">01</div><h3>Create an account</h3><p>Register as a patient and receive your unique patient ID.</p></article><article class="step"><div class="step-icon">02</div><h3>Request a wheelchair</h3><p>Choose an available wheelchair and submit your rental request.</p></article><article class="step"><div class="step-icon">03</div><h3>Track your request</h3><p>Log in to see updates as hospital staff review your request.</p></article></div></div></section>
+    <section class="cta-section" id="contact"><div class="container cta-inner"><div><h2>Ready to get started?</h2><p>Create an account to request wheelchair support during your hospital visit.</p></div><a class="btn btn-white" href="{{ url_for('register') }}">Create an account →</a></div></section>
+  </main>
+  <footer><div class="container footer-inner"><span>© 2026 WheelCare · General Hospital</span><span>Hospital Wheelchair Rental System</span></div></footer>
+</body>
+</html>

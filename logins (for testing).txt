@@ -1,0 +1,14 @@
+Field	Test value
+Full name	John Smith
+Email	john@example.com
+Phone	0871234567
+Password	TestPassword123!
+
+jane.murphy@example.com
+	TestPassword123!
+
+Administrator full name: admin admin
+Administrator email: admin@example.com
+admin
+
+http://127.0.0.1:5000/admin#wheelchairs
