@@ -1,0 +1,78 @@
+{"timestamp": "2026-11-26T21:09:07.521064+00:00", "event": "login", "outcome": "failure", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login"}
+{"timestamp": "2026-11-26T21:10:03.318345+00:00", "event": "login", "outcome": "failure", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login"}
+{"timestamp": "2026-11-26T21:10:28.376463+00:00", "event": "login", "outcome": "success", "user_id": "3", "role": "admin", "source_ip": "127.0.0.1", "endpoint": "login"}
+{"timestamp": "2026-11-26T21:10:47.273048+00:00", "event": "login", "outcome": "failure", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login"}
+{"timestamp": "2026-11-26T21:11:32.331292+00:00", "event": "login", "outcome": "success", "user_id": "2", "role": "doctor", "source_ip": "127.0.0.1", "endpoint": "login"}
+{"timestamp": "2026-11-26T21:11:41.201059+00:00", "event": "access_denied", "outcome": "denied", "user_id": "2", "role": "doctor", "source_ip": "127.0.0.1", "endpoint": "admin", "status": 403}
+{"timestamp": "2026-11-26T21:12:13.710351+00:00", "event": "doctor_rental_update", "outcome": "success", "user_id": "2", "role": "doctor", "source_ip": "127.0.0.1", "endpoint": "doctor_update_rental", "target_id": 2, "rental_status": "Approved"}
+{"timestamp": "2026-11-26T21:12:24.798258+00:00", "event": "logout", "outcome": "success", "user_id": "2", "role": "doctor", "source_ip": "127.0.0.1", "endpoint": "logout"}
+{"timestamp": "2026-11-26T21:29:06.586129+00:00", "event": "login", "outcome": "success", "user_id": "1", "role": "patient", "source_ip": "127.0.0.1", "endpoint": "login"}
+{"timestamp": "2026-11-26T21:29:09.963672+00:00", "event": "logout", "outcome": "success", "user_id": "1", "role": "patient", "source_ip": "127.0.0.1", "endpoint": "logout"}
+{"timestamp": "2026-11-26T21:29:31.719772+00:00", "event": "login", "outcome": "success", "user_id": "2", "role": "doctor", "source_ip": "127.0.0.1", "endpoint": "login"}
+{"timestamp": "2026-11-26T21:29:34.778278+00:00", "event": "logout", "outcome": "success", "user_id": "2", "role": "doctor", "source_ip": "127.0.0.1", "endpoint": "logout"}
+{"timestamp": "2026-11-26T21:29:56.849173+00:00", "event": "login", "outcome": "success", "user_id": "3", "role": "admin", "source_ip": "127.0.0.1", "endpoint": "login"}
+{"timestamp": "2026-11-26T21:31:30.459524+00:00", "event": "logout", "outcome": "success", "user_id": "3", "role": "admin", "source_ip": "127.0.0.1", "endpoint": "logout"}
+{"timestamp": "2026-11-26T21:35:33.905786+00:00", "event": "login", "outcome": "success", "user_id": "3", "role": "admin", "source_ip": "127.0.0.1", "endpoint": "login"}
+{"timestamp": "2026-11-26T21:36:19.023808+00:00", "event": "logout", "outcome": "success", "user_id": "3", "role": "admin", "source_ip": "127.0.0.1", "endpoint": "logout"}
+{"timestamp": "2026-11-26T21:39:17.676976+00:00", "event": "login", "outcome": "failure", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login"}
+{"timestamp": "2026-11-26T21:39:22.425364+00:00", "event": "login", "outcome": "failure", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login"}
+{"timestamp": "2026-11-26T21:39:32.567846+00:00", "event": "login", "outcome": "failure", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login"}
+{"timestamp": "2026-11-26T21:39:39.145229+00:00", "event": "login", "outcome": "failure", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login"}
+{"timestamp": "2026-11-26T21:40:19.625736+00:00", "event": "login", "outcome": "success", "user_id": "2", "role": "doctor", "source_ip": "127.0.0.1", "endpoint": "login"}
+{"timestamp": "2026-11-26T21:59:11.819311+00:00", "event": "session_invalid_or_expired", "outcome": "denied", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "doctor"}
+{"timestamp": "2026-11-26T22:01:20.573969+00:00", "event": "login", "outcome": "success", "user_id": "3", "role": "admin", "source_ip": "127.0.0.1", "endpoint": "login"}
+{"timestamp": "2026-11-26T22:03:36.245338+00:00", "event": "session_invalid_or_expired", "outcome": "denied", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "admin"}
+{"timestamp": "2026-11-26T22:43:19.962740+00:00", "event": "login", "outcome": "failure", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login"}
+{"timestamp": "2026-11-26T22:43:27.349321+00:00", "event": "login", "outcome": "failure", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login"}
+{"timestamp": "2026-11-26T22:43:35.910555+00:00", "event": "login", "outcome": "failure", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login"}
+{"timestamp": "2026-11-26T22:43:45.016538+00:00", "event": "login", "outcome": "failure", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login"}
+{"timestamp": "2026-11-26T22:43:52.286456+00:00", "event": "login", "outcome": "failure", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login"}
+{"timestamp": "2026-11-26T22:44:07.468682+00:00", "event": "login_rate_limited", "outcome": "denied", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login"}
+{"timestamp": "2026-11-26T22:45:44.788326+00:00", "event": "login_rate_limited", "outcome": "denied", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login"}
+{"timestamp": "2026-11-26T22:46:37.975149+00:00", "event": "login_rate_limited", "outcome": "denied", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login"}
+{"timestamp": "2026-11-26T22:50:16.182889+00:00", "event": "password_policy_rejected", "outcome": "denied", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "register"}
+{"timestamp": "2026-11-26T22:52:47.256110+00:00", "event": "registration", "outcome": "success", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "register", "target_id": 5}
+{"timestamp": "2026-11-26T22:52:56.314093+00:00", "event": "login", "outcome": "success", "user_id": "5", "role": "patient", "source_ip": "127.0.0.1", "endpoint": "login"}
+{"timestamp": "2026-11-26T22:58:20.602274+00:00", "event": "password_policy_rejected", "outcome": "denied", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "register"}
+{"timestamp": "2026-11-26T22:59:30.923723+00:00", "event": "password_policy_rejected", "outcome": "denied", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "register"}
+{"timestamp": "2026-11-27T00:12:24.809018+00:00", "event": "session_invalid_or_expired", "outcome": "denied", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "patient"}
+{"timestamp": "2026-11-27T00:14:06.678622+00:00", "event": "login", "outcome": "success", "user_id": "1", "role": "patient", "source_ip": "127.0.0.1", "endpoint": "login"}
+{"timestamp": "2026-11-27T00:14:24.443615+00:00", "event": "rental_create", "outcome": "success", "user_id": "1", "role": "patient", "source_ip": "127.0.0.1", "endpoint": "request_wheelchair", "target_id": 4}
+{"timestamp": "2026-11-27T00:14:41.373696+00:00", "event": "logout", "outcome": "success", "user_id": "1", "role": "patient", "source_ip": "127.0.0.1", "endpoint": "logout"}
+{"timestamp": "2026-11-27T00:15:02.139360+00:00", "event": "login", "outcome": "success", "user_id": "2", "role": "doctor", "source_ip": "127.0.0.1", "endpoint": "login"}
+{"timestamp": "2026-11-27T00:15:14.449745+00:00", "event": "doctor_rental_update", "outcome": "success", "user_id": "2", "role": "doctor", "source_ip": "127.0.0.1", "endpoint": "doctor_update_rental", "target_id": 4, "rental_status": "Approved"}
+{"timestamp": "2026-11-27T00:15:22.610834+00:00", "event": "doctor_rental_update", "outcome": "success", "user_id": "2", "role": "doctor", "source_ip": "127.0.0.1", "endpoint": "doctor_update_rental", "target_id": 4, "rental_status": "Approved"}
+{"timestamp": "2026-11-27T00:15:40.535752+00:00", "event": "logout", "outcome": "success", "user_id": "2", "role": "doctor", "source_ip": "127.0.0.1", "endpoint": "logout"}
+{"timestamp": "2026-11-27T00:16:23.201740+00:00", "event": "csrf_rejected", "outcome": "denied", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login", "status": 400}
+{"timestamp": "2026-11-27T00:16:34.310641+00:00", "event": "csrf_rejected", "outcome": "denied", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login", "status": 400}
+{"timestamp": "2026-11-27T00:17:05.508146+00:00", "event": "login", "outcome": "failure", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login"}
+{"timestamp": "2026-11-27T00:17:33.790224+00:00", "event": "login", "outcome": "failure", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login"}
+{"timestamp": "2026-11-27T00:21:28.809366+00:00", "event": "login", "outcome": "success", "user_id": "3", "role": "admin", "source_ip": "127.0.0.1", "endpoint": "login"}
+{"timestamp": "2026-11-27T00:22:48.221959+00:00", "event": "admin_operation", "outcome": "success", "user_id": "3", "role": "admin", "source_ip": "127.0.0.1", "endpoint": "admin_action", "kind": "chair", "action": "create", "target_id": 5}
+{"timestamp": "2026-11-27T00:22:57.049830+00:00", "event": "admin_operation", "outcome": "success", "user_id": "3", "role": "admin", "source_ip": "127.0.0.1", "endpoint": "admin_action", "kind": "chair", "action": "update", "target_id": 5}
+{"timestamp": "2026-11-27T00:23:02.237113+00:00", "event": "logout", "outcome": "success", "user_id": "3", "role": "admin", "source_ip": "127.0.0.1", "endpoint": "logout"}
+{"timestamp": "2026-11-27T00:24:06.423507+00:00", "event": "registration", "outcome": "success", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "register", "target_id": 6}
+{"timestamp": "2026-11-27T00:24:17.197226+00:00", "event": "login", "outcome": "success", "user_id": "6", "role": "patient", "source_ip": "127.0.0.1", "endpoint": "login"}
+{"timestamp": "2026-11-27T00:24:36.157362+00:00", "event": "logout", "outcome": "success", "user_id": "6", "role": "patient", "source_ip": "127.0.0.1", "endpoint": "logout"}
+{"timestamp": "2026-11-27T00:30:54.653483+00:00", "event": "csrf_rejected", "outcome": "denied", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login", "status": 400}
+{"timestamp": "2026-11-27T00:45:58.662472+00:00", "event": "csrf_rejected", "outcome": "denied", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login", "status": 400}
+{"timestamp": "2026-11-27T00:47:01.296882+00:00", "event": "login", "outcome": "failure", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login"}
+{"timestamp": "2026-11-27T00:47:14.907122+00:00", "event": "login", "outcome": "success", "user_id": "6", "role": "patient", "source_ip": "127.0.0.1", "endpoint": "login"}
+{"timestamp": "2026-11-27T00:50:02.146057+00:00", "event": "login", "outcome": "success", "user_id": "6", "role": "patient", "source_ip": "127.0.0.1", "endpoint": "login"}
+{"timestamp": "2026-11-27T00:50:15.646887+00:00", "event": "logout", "outcome": "success", "user_id": "6", "role": "patient", "source_ip": "127.0.0.1", "endpoint": "logout"}
+{"timestamp": "2026-11-27T00:50:51.306156+00:00", "event": "registration", "outcome": "success", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "register", "target_id": 7}
+{"timestamp": "2026-11-27T00:51:11.492508+00:00", "event": "login", "outcome": "success", "user_id": "7", "role": "patient", "source_ip": "127.0.0.1", "endpoint": "login"}
+{"timestamp": "2026-11-27T01:01:28.344677+00:00", "event": "login", "outcome": "success", "user_id": "6", "role": "patient", "source_ip": "127.0.0.1", "endpoint": "login"}
+{"timestamp": "2026-11-27T01:01:39.721912+00:00", "event": "rental_create", "outcome": "success", "user_id": "6", "role": "patient", "source_ip": "127.0.0.1", "endpoint": "request_wheelchair", "target_id": 5}
+{"timestamp": "2026-11-27T01:01:56.647145+00:00", "event": "rental_create", "outcome": "denied", "user_id": "6", "role": "patient", "source_ip": "127.0.0.1", "endpoint": "request_wheelchair"}
+{"timestamp": "2026-11-27T01:02:30.807816+00:00", "event": "logout", "outcome": "success", "user_id": "6", "role": "patient", "source_ip": "127.0.0.1", "endpoint": "logout"}
+{"timestamp": "2026-11-27T01:02:51.309017+00:00", "event": "login", "outcome": "success", "user_id": "2", "role": "doctor", "source_ip": "127.0.0.1", "endpoint": "login"}
+{"timestamp": "2026-11-27T01:03:06.835696+00:00", "event": "doctor_rental_update", "outcome": "success", "user_id": "2", "role": "doctor", "source_ip": "127.0.0.1", "endpoint": "doctor_update_rental", "target_id": 5, "rental_status": "Approved"}
+{"timestamp": "2026-11-27T01:03:12.288914+00:00", "event": "logout", "outcome": "success", "user_id": "2", "role": "doctor", "source_ip": "127.0.0.1", "endpoint": "logout"}
+{"timestamp": "2026-11-27T01:03:18.258934+00:00", "event": "login", "outcome": "success", "user_id": "6", "role": "patient", "source_ip": "127.0.0.1", "endpoint": "login"}
+{"timestamp": "2026-11-27T01:03:30.629143+00:00", "event": "logout", "outcome": "success", "user_id": "6", "role": "patient", "source_ip": "127.0.0.1", "endpoint": "logout"}
+{"timestamp": "2026-11-27T01:03:46.151781+00:00", "event": "login", "outcome": "success", "user_id": "3", "role": "admin", "source_ip": "127.0.0.1", "endpoint": "login"}
+{"timestamp": "2026-11-27T01:03:58.549946+00:00", "event": "admin_operation", "outcome": "success", "user_id": "3", "role": "admin", "source_ip": "127.0.0.1", "endpoint": "admin_action", "kind": "patient", "action": "delete", "target_id": 4}
+{"timestamp": "2026-11-27T01:04:04.534625+00:00", "event": "admin_operation", "outcome": "success", "user_id": "3", "role": "admin", "source_ip": "127.0.0.1", "endpoint": "admin_action", "kind": "doctor", "action": "delete", "target_id": 4}
+{"timestamp": "2026-11-27T01:04:22.757449+00:00", "event": "admin_operation", "outcome": "success", "user_id": "3", "role": "admin", "source_ip": "127.0.0.1", "endpoint": "admin_action", "kind": "rental", "action": "cancel", "target_id": 4}
+{"timestamp": "2026-11-27T01:04:38.722962+00:00", "event": "logout", "outcome": "success", "user_id": "3", "role": "admin", "source_ip": "127.0.0.1", "endpoint": "logout"}
