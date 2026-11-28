@@ -1,0 +1,2 @@
+Start Virtual Enviroment:
+\wheelchair-site> ..\.venv\Scripts\Activate.ps1
