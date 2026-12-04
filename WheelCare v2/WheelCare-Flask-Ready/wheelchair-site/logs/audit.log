@@ -1973,3 +1973,4 @@
 {"timestamp": "2026-11-29T00:17:04.363000+00:00", "event": "csrf_rejected", "outcome": "denied", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "register", "status": 400}
 {"timestamp": "2026-11-29T00:17:04.367468+00:00", "event": "csrf_rejected", "outcome": "denied", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login", "status": 400}
 {"timestamp": "2026-11-29T00:17:04.371468+00:00", "event": "csrf_rejected", "outcome": "denied", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "register", "status": 400}
+{"timestamp": "2026-11-29T22:57:53.805880+00:00", "event": "login", "outcome": "success", "user_id": "2", "role": "doctor", "source_ip": "127.0.0.1", "endpoint": "login"}
