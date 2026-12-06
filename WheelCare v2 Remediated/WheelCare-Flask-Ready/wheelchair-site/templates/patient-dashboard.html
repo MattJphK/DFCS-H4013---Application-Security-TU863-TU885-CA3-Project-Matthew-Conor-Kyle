@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Patient Dashboard | WheelCare</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body class="dashboard-body">
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="brand" href="{{ url_for('home') }}"><span class="brand-icon" aria-hidden="true">✚</span><span>Wheel<span class="brand-accent">Care</span><small>GENERAL HOSPITAL</small></span></a>
+    <nav class="dashboard-nav" aria-label="Patient dashboard navigation"><a href="#catalogue">Wheelchairs</a><a href="#rentals">My rentals</a><a href="#profile">My profile</a></nav>
+    <form action="{{ url_for('logout') }}" method="POST">
+    <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+<button class="btn btn-outline" type="submit">Log out</button></form>
+  </div>
+</header>
+<main class="container dashboard-main">
+  {% with messages = get_flashed_messages(with_categories=true) %}
+    {% for category, message in messages %}<p class="form-notice" role="status">{{ message }}</p>{% endfor %}
+  {% endwith %}
+  <section class="dashboard-welcome"><div><span class="eyebrow">PATIENT PORTAL</span><h1>Welcome, {{ current_user.full_name }}</h1><p>Find a wheelchair for your visit, review your requests, and check your patient details.</p></div><a class="btn btn-primary" href="#catalogue">Browse wheelchairs →</a></section>
+  <div class="dashboard-stats">
+    <div class="stat-card"><span>Patient ID</span><strong>{{ patient_info['patient_id'] }}</strong><small>Your unique ID</small></div>
+    <div class="stat-card"><span>Active rentals</span><strong>{{ rentals | selectattr('status', 'equalto', 'Active') | list | length }}</strong><small>Currently active</small></div>
+    <div class="stat-card"><span>Pending requests</span><strong>{{ rentals | selectattr('status', 'equalto', 'Pending') | list | length }}</strong><small>Awaiting review</small></div>
+  </div>
+  <section id="catalogue" class="dashboard-section">
+    <div class="section-title"><div><span class="eyebrow">AVAILABLE EQUIPMENT</span><h2>Browse wheelchairs</h2></div><p>Choose a wheelchair and submit a rental request for review.</p></div>
+    <div class="wheelchair-grid">
+      {% for chair in wheelchairs %}
+      <article class="wheelchair-card">
+        <div class="chair-visual">♿</div>
+        <div class="chair-content">
+          <span class="availability">● {{ chair['quantity'] }} units in inventory</span>
+          <h3>{{ chair['model'] }}</h3>
+          <p>{{ chair['type'] }} wheelchair for hospital mobility.</p>
+          <button class="btn btn-primary request-btn" type="button" data-chair-id="{{ chair['wheelchair_id'] }}" data-chair="{{ chair['model'] }}" {% if chair['quantity'] == 0 %}disabled{% endif %}>Request wheelchair</button>
+        </div>
+      </article>
+      {% else %}
+      <p>No wheelchair models are currently listed.</p>
+      {% endfor %}
+    </div>
+  </section>
+  <section id="rentals" class="dashboard-section">
+    <div class="section-title"><div><span class="eyebrow">YOUR REQUESTS</span><h2>My rentals</h2></div></div>
+    {% if rentals %}
+    <div class="doctor-table-wrap"><table class="doctor-table"><thead><tr><th>Order ID</th><th>Wheelchair</th><th>Start date</th><th>Return date</th><th>Status</th></tr></thead><tbody>
+      {% for rental in rentals %}<tr><td>#{{ rental['rental_id'] }}</td><td>{{ rental['model'] }}</td><td>{{ rental['start_date'] }}</td><td>{{ rental['end_date'] }}</td><td>{{ rental['status'] }}</td></tr>{% endfor %}
+    </tbody></table></div>
+    {% else %}
+    <div class="empty-state"><span aria-hidden="true">📋</span><h3>No rental requests yet</h3><p>When you submit a request, its status will appear here.</p><a href="#catalogue" class="btn btn-outline">Explore wheelchairs</a></div>
+    {% endif %}
+  </section>
+  <section id="profile" class="dashboard-section">
+    <div class="section-title"><div><span class="eyebrow">ACCOUNT DETAILS</span><h2>My profile</h2></div></div>
+    <div class="profile-panel"><div><small>Patient ID</small><strong>{{ patient_info['patient_id'] }}</strong></div><div><small>Name</small><strong>{{ current_user.full_name }}</strong></div><div><small>Email</small><strong>{{ current_user.email }}</strong></div><div><small>Phone</small><strong>{{ patient_info['phone'] or 'Not provided' }}</strong></div></div>
+  </section>
+</main>
+<dialog id="request-dialog" class="request-dialog" aria-labelledby="request-title">
+  <form id="request-form" action="{{ url_for('request_wheelchair') }}" method="POST">
+    <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+
+    <div class="dialog-top"><div><span class="eyebrow">WHEELCHAIR REQUEST</span><h2 id="request-title">Request a wheelchair</h2></div><button class="close-dialog" type="button" aria-label="Close form">×</button></div>
+    <p id="chosen-chair"></p>
+    <input type="hidden" name="wheelchair_id" id="wheelchair-id">
+    <label for="start-date">Start date</label><input id="start-date" name="start_date" type="date" required>
+    <label for="end-date">Return date</label><input id="end-date" name="end_date" type="date" required>
+    <button class="btn btn-primary auth-submit" type="submit">Submit rental request</button>
+    <p id="request-message" class="form-notice" role="status" hidden></p>
+  </form>
+</dialog>
+<footer><div class="container footer-inner"><span>© 2026 WheelCare · General Hospital</span><span>Patient dashboard</span></div></footer>
+<script src="{{ url_for('static', filename='patient-dashboard.js') }}"></script>
+</body>
+</html>
