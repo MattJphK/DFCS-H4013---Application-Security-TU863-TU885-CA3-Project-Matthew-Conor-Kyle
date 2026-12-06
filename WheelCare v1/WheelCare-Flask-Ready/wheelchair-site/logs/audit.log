@@ -986,3 +986,214 @@
 {"timestamp": "2026-11-28T21:37:38.425463+00:00", "event": "password_policy_rejected", "outcome": "denied", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "register"}
 {"timestamp": "2026-11-28T21:37:38.439544+00:00", "event": "password_policy_rejected", "outcome": "denied", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "register"}
 {"timestamp": "2026-11-28T21:37:38.454154+00:00", "event": "password_policy_rejected", "outcome": "denied", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "register"}
+{"timestamp": "2026-12-02T23:13:21.754390+00:00", "event": "registration", "outcome": "success", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "register", "target_id": 8}
+{"timestamp": "2026-12-02T23:14:12.649579+00:00", "event": "registration", "outcome": "success", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "register", "target_id": 9}
+{"timestamp": "2026-12-02T23:15:58.042715+00:00", "event": "login", "outcome": "failure", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login"}
+{"timestamp": "2026-12-02T23:16:06.322329+00:00", "event": "login", "outcome": "failure", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login"}
+{"timestamp": "2026-12-02T23:16:11.328157+00:00", "event": "login", "outcome": "failure", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login"}
+{"timestamp": "2026-12-02T23:16:20.559544+00:00", "event": "login", "outcome": "failure", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login"}
+{"timestamp": "2026-12-02T23:16:39.253046+00:00", "event": "login", "outcome": "failure", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login"}
+{"timestamp": "2026-12-02T23:16:46.430690+00:00", "event": "login_rate_limited", "outcome": "denied", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login"}
+{"timestamp": "2026-12-02T23:29:42.471553+00:00", "event": "registration", "outcome": "success", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "register", "target_id": 10}
+{"timestamp": "2026-12-02T23:29:47.474775+00:00", "event": "login", "outcome": "failure", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login"}
+{"timestamp": "2026-12-02T23:29:50.807684+00:00", "event": "login", "outcome": "failure", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login"}
+{"timestamp": "2026-12-02T23:29:57.192579+00:00", "event": "login", "outcome": "failure", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login"}
+{"timestamp": "2026-12-02T23:30:02.590541+00:00", "event": "login", "outcome": "failure", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login"}
+{"timestamp": "2026-12-02T23:30:07.717714+00:00", "event": "login", "outcome": "success", "user_id": "10", "role": "patient", "source_ip": "127.0.0.1", "endpoint": "login"}
+{"timestamp": "2026-12-02T23:30:11.109168+00:00", "event": "logout", "outcome": "success", "user_id": "10", "role": "patient", "source_ip": "127.0.0.1", "endpoint": "logout"}
+{"timestamp": "2026-12-02T23:30:15.897569+00:00", "event": "login", "outcome": "failure", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login"}
+{"timestamp": "2026-12-02T23:30:21.074298+00:00", "event": "login_rate_limited", "outcome": "denied", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login"}
+{"timestamp": "2026-12-05T21:57:58.631544+00:00", "event": "application_error", "outcome": "failure", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "register", "status": 500}
+{"timestamp": "2026-12-05T21:58:48.335032+00:00", "event": "application_error", "outcome": "failure", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "register", "status": 500}
+{"timestamp": "2026-12-05T22:09:25.180864+00:00", "event": "registration", "outcome": "success", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "register", "target_id": 8}
+{"timestamp": "2026-12-05T22:10:43.582243+00:00", "event": "login", "outcome": "failure", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login"}
+{"timestamp": "2026-12-05T22:10:56.578174+00:00", "event": "login", "outcome": "failure", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login"}
+{"timestamp": "2026-12-05T22:11:02.052522+00:00", "event": "login", "outcome": "failure", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login"}
+{"timestamp": "2026-12-05T22:11:07.550140+00:00", "event": "login", "outcome": "failure", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login"}
+{"timestamp": "2026-12-05T22:11:13.935412+00:00", "event": "login", "outcome": "failure", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login"}
+{"timestamp": "2026-12-05T22:11:18.501674+00:00", "event": "login_rate_limited", "outcome": "denied", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login"}
+{"timestamp": "2026-12-05T22:11:49.509440+00:00", "event": "login_rate_limited", "outcome": "denied", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login"}
+{"timestamp": "2026-12-05T22:13:55.118277+00:00", "event": "password_policy_rejected", "outcome": "denied", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "register"}
+{"timestamp": "2026-12-05T22:14:54.699033+00:00", "event": "registration", "outcome": "success", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "register", "target_id": 9}
+{"timestamp": "2026-12-05T22:15:02.569309+00:00", "event": "login", "outcome": "failure", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login"}
+{"timestamp": "2026-12-05T22:15:07.586549+00:00", "event": "login", "outcome": "failure", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login"}
+{"timestamp": "2026-12-05T22:15:11.420502+00:00", "event": "login", "outcome": "failure", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login"}
+{"timestamp": "2026-12-05T22:15:15.612096+00:00", "event": "login", "outcome": "failure", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login"}
+{"timestamp": "2026-12-05T22:15:22.260233+00:00", "event": "login", "outcome": "failure", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login"}
+{"timestamp": "2026-12-05T22:15:30.327365+00:00", "event": "login_rate_limited", "outcome": "denied", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login"}
+{"timestamp": "2026-12-05T22:16:01.147309+00:00", "event": "registration", "outcome": "success", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "register", "target_id": 10}
+{"timestamp": "2026-12-05T22:16:08.111196+00:00", "event": "login", "outcome": "failure", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login"}
+{"timestamp": "2026-12-05T22:16:12.201544+00:00", "event": "login", "outcome": "failure", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login"}
+{"timestamp": "2026-12-05T22:16:16.085641+00:00", "event": "login", "outcome": "failure", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login"}
+{"timestamp": "2026-12-05T22:16:20.634020+00:00", "event": "login", "outcome": "failure", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login"}
+{"timestamp": "2026-12-05T22:16:31.548847+00:00", "event": "login", "outcome": "success", "user_id": "10", "role": "patient", "source_ip": "127.0.0.1", "endpoint": "login"}
+{"timestamp": "2026-12-05T22:16:35.973731+00:00", "event": "logout", "outcome": "success", "user_id": "10", "role": "patient", "source_ip": "127.0.0.1", "endpoint": "logout"}
+{"timestamp": "2026-12-05T22:16:43.722442+00:00", "event": "login", "outcome": "failure", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login"}
+{"timestamp": "2026-12-05T22:16:48.759555+00:00", "event": "login_rate_limited", "outcome": "denied", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login"}
+{"timestamp": "2026-12-05T22:32:22.869033+00:00", "event": "login", "outcome": "success", "user_id": "10", "role": "patient", "source_ip": "127.0.0.1", "endpoint": "login"}
+{"timestamp": "2026-12-05T22:33:23.695226+00:00", "event": "rental_create", "outcome": "success", "user_id": "10", "role": "patient", "source_ip": "127.0.0.1", "endpoint": "request_wheelchair", "target_id": 7}
+{"timestamp": "2026-12-05T22:33:45.386565+00:00", "event": "logout", "outcome": "success", "user_id": "10", "role": "patient", "source_ip": "127.0.0.1", "endpoint": "logout"}
+{"timestamp": "2026-12-05T22:34:29.791503+00:00", "event": "login", "outcome": "failure", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login"}
+{"timestamp": "2026-12-05T22:35:11.322584+00:00", "event": "login", "outcome": "failure", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login"}
+{"timestamp": "2026-12-05T22:37:41.912257+00:00", "event": "login", "outcome": "failure", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login"}
+{"timestamp": "2026-12-05T22:37:59.198882+00:00", "event": "login", "outcome": "success", "user_id": "11", "role": "doctor", "source_ip": "127.0.0.1", "endpoint": "login"}
+{"timestamp": "2026-12-05T22:38:32.356929+00:00", "event": "doctor_rental_update", "outcome": "success", "user_id": "11", "role": "doctor", "source_ip": "127.0.0.1", "endpoint": "doctor_update_rental", "target_id": 7, "rental_status": "Approved"}
+{"timestamp": "2026-12-05T23:00:17.884691+00:00", "event": "registration", "outcome": "success", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "register", "target_id": 12}
+{"timestamp": "2026-12-05T23:07:16.464980+00:00", "event": "registration", "outcome": "success", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "register", "target_id": 13}
+{"timestamp": "2026-12-05T23:07:16.787874+00:00", "event": "registration", "outcome": "failure", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "register"}
+{"timestamp": "2026-12-05T23:07:17.231321+00:00", "event": "registration", "outcome": "success", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "register", "target_id": 14}
+{"timestamp": "2026-12-05T23:07:17.687034+00:00", "event": "registration", "outcome": "success", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "register", "target_id": 15}
+{"timestamp": "2026-12-05T23:07:18.109331+00:00", "event": "registration", "outcome": "success", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "register", "target_id": 16}
+{"timestamp": "2026-12-05T23:07:18.598311+00:00", "event": "registration", "outcome": "success", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "register", "target_id": 17}
+{"timestamp": "2026-12-05T23:07:19.148084+00:00", "event": "registration", "outcome": "success", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "register", "target_id": 18}
+{"timestamp": "2026-12-05T23:07:19.687036+00:00", "event": "registration", "outcome": "success", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "register", "target_id": 19}
+{"timestamp": "2026-12-05T23:07:20.320575+00:00", "event": "registration", "outcome": "success", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "register", "target_id": 20}
+{"timestamp": "2026-12-05T23:07:21.008580+00:00", "event": "registration", "outcome": "success", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "register", "target_id": 21}
+{"timestamp": "2026-12-05T23:07:21.654194+00:00", "event": "registration", "outcome": "success", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "register", "target_id": 22}
+{"timestamp": "2026-12-05T23:07:22.353668+00:00", "event": "registration", "outcome": "success", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "register", "target_id": 23}
+{"timestamp": "2026-12-05T23:07:23.086676+00:00", "event": "registration", "outcome": "success", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "register", "target_id": 24}
+{"timestamp": "2026-12-05T23:07:23.853474+00:00", "event": "registration", "outcome": "success", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "register", "target_id": 25}
+{"timestamp": "2026-12-05T23:07:24.587494+00:00", "event": "registration", "outcome": "success", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "register", "target_id": 26}
+{"timestamp": "2026-12-05T23:07:25.386800+00:00", "event": "registration", "outcome": "success", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "register", "target_id": 27}
+{"timestamp": "2026-12-05T23:07:26.220241+00:00", "event": "registration", "outcome": "success", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "register", "target_id": 28}
+{"timestamp": "2026-12-05T23:07:27.020383+00:00", "event": "registration", "outcome": "success", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "register", "target_id": 29}
+{"timestamp": "2026-12-05T23:07:27.965040+00:00", "event": "registration", "outcome": "success", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "register", "target_id": 30}
+{"timestamp": "2026-12-05T23:07:28.876172+00:00", "event": "registration", "outcome": "success", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "register", "target_id": 31}
+{"timestamp": "2026-12-05T23:07:29.853833+00:00", "event": "registration", "outcome": "success", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "register", "target_id": 32}
+{"timestamp": "2026-12-05T23:07:30.731605+00:00", "event": "registration", "outcome": "success", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "register", "target_id": 33}
+{"timestamp": "2026-12-05T23:07:31.609681+00:00", "event": "registration", "outcome": "success", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "register", "target_id": 34}
+{"timestamp": "2026-12-05T23:07:32.532026+00:00", "event": "registration", "outcome": "success", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "register", "target_id": 35}
+{"timestamp": "2026-12-05T23:07:33.498291+00:00", "event": "registration", "outcome": "success", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "register", "target_id": 36}
+{"timestamp": "2026-12-05T23:07:34.598435+00:00", "event": "registration", "outcome": "success", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "register", "target_id": 37}
+{"timestamp": "2026-12-05T23:07:35.754625+00:00", "event": "registration", "outcome": "success", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "register", "target_id": 38}
+{"timestamp": "2026-12-05T23:07:37.021536+00:00", "event": "registration", "outcome": "success", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "register", "target_id": 39}
+{"timestamp": "2026-12-05T23:07:38.299642+00:00", "event": "registration", "outcome": "success", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "register", "target_id": 40}
+{"timestamp": "2026-12-05T23:07:39.588027+00:00", "event": "registration", "outcome": "success", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "register", "target_id": 41}
+{"timestamp": "2026-12-05T23:07:40.921656+00:00", "event": "registration", "outcome": "success", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "register", "target_id": 42}
+{"timestamp": "2026-12-05T23:07:42.344001+00:00", "event": "registration", "outcome": "success", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "register", "target_id": 43}
+{"timestamp": "2026-12-05T23:07:43.777228+00:00", "event": "registration", "outcome": "success", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "register", "target_id": 44}
+{"timestamp": "2026-12-05T23:07:45.166261+00:00", "event": "registration", "outcome": "success", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "register", "target_id": 45}
+{"timestamp": "2026-12-05T23:07:46.555359+00:00", "event": "registration", "outcome": "success", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "register", "target_id": 46}
+{"timestamp": "2026-12-05T23:07:48.143946+00:00", "event": "registration", "outcome": "success", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "register", "target_id": 47}
+{"timestamp": "2026-12-05T23:07:49.666402+00:00", "event": "registration", "outcome": "success", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "register", "target_id": 48}
+{"timestamp": "2026-12-05T23:07:51.277013+00:00", "event": "registration", "outcome": "success", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "register", "target_id": 49}
+{"timestamp": "2026-12-05T23:07:52.911605+00:00", "event": "registration", "outcome": "success", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "register", "target_id": 50}
+{"timestamp": "2026-12-05T23:07:54.566302+00:00", "event": "registration", "outcome": "success", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "register", "target_id": 51}
+{"timestamp": "2026-12-05T23:07:56.222481+00:00", "event": "registration", "outcome": "success", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "register", "target_id": 52}
+{"timestamp": "2026-12-05T23:07:57.933292+00:00", "event": "registration", "outcome": "success", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "register", "target_id": 53}
+{"timestamp": "2026-12-05T23:07:59.755862+00:00", "event": "registration", "outcome": "success", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "register", "target_id": 54}
+{"timestamp": "2026-12-05T23:08:01.556060+00:00", "event": "registration", "outcome": "success", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "register", "target_id": 55}
+{"timestamp": "2026-12-05T23:08:03.334093+00:00", "event": "registration", "outcome": "success", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "register", "target_id": 56}
+{"timestamp": "2026-12-05T23:08:05.200152+00:00", "event": "registration", "outcome": "success", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "register", "target_id": 57}
+{"timestamp": "2026-12-05T23:08:07.100901+00:00", "event": "registration", "outcome": "success", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "register", "target_id": 58}
+{"timestamp": "2026-12-05T23:08:09.067336+00:00", "event": "registration", "outcome": "success", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "register", "target_id": 59}
+{"timestamp": "2026-12-05T23:08:11.033865+00:00", "event": "registration", "outcome": "success", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "register", "target_id": 60}
+{"timestamp": "2026-12-05T23:08:13.078486+00:00", "event": "registration", "outcome": "success", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "register", "target_id": 61}
+{"timestamp": "2026-12-05T23:08:15.234379+00:00", "event": "registration", "outcome": "success", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "register", "target_id": 62}
+{"timestamp": "2026-12-05T23:38:32.379768+00:00", "event": "login", "outcome": "failure", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login"}
+{"timestamp": "2026-12-06T00:11:46.255834+00:00", "event": "csrf_rejected", "outcome": "denied", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login", "status": 400}
+{"timestamp": "2026-12-06T00:11:46.371988+00:00", "event": "csrf_rejected", "outcome": "denied", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login", "status": 400}
+{"timestamp": "2026-12-06T00:11:46.466843+00:00", "event": "csrf_rejected", "outcome": "denied", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login", "status": 400}
+{"timestamp": "2026-12-06T00:11:46.577298+00:00", "event": "csrf_rejected", "outcome": "denied", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login", "status": 400}
+{"timestamp": "2026-12-06T00:11:46.738985+00:00", "event": "csrf_rejected", "outcome": "denied", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login", "status": 400}
+{"timestamp": "2026-12-06T00:11:46.926617+00:00", "event": "csrf_rejected", "outcome": "denied", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login", "status": 400}
+{"timestamp": "2026-12-06T00:11:47.140958+00:00", "event": "csrf_rejected", "outcome": "denied", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login", "status": 400}
+{"timestamp": "2026-12-06T00:11:47.377976+00:00", "event": "csrf_rejected", "outcome": "denied", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login", "status": 400}
+{"timestamp": "2026-12-06T00:11:47.639962+00:00", "event": "csrf_rejected", "outcome": "denied", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login", "status": 400}
+{"timestamp": "2026-12-06T00:11:47.926820+00:00", "event": "csrf_rejected", "outcome": "denied", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login", "status": 400}
+{"timestamp": "2026-12-06T00:11:48.303309+00:00", "event": "csrf_rejected", "outcome": "denied", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login", "status": 400}
+{"timestamp": "2026-12-06T00:11:48.645857+00:00", "event": "csrf_rejected", "outcome": "denied", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login", "status": 400}
+{"timestamp": "2026-12-06T00:11:49.013720+00:00", "event": "csrf_rejected", "outcome": "denied", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login", "status": 400}
+{"timestamp": "2026-12-06T00:11:49.405091+00:00", "event": "csrf_rejected", "outcome": "denied", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login", "status": 400}
+{"timestamp": "2026-12-06T00:11:49.821804+00:00", "event": "csrf_rejected", "outcome": "denied", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login", "status": 400}
+{"timestamp": "2026-12-06T00:11:50.263282+00:00", "event": "csrf_rejected", "outcome": "denied", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login", "status": 400}
+{"timestamp": "2026-12-06T00:11:50.730380+00:00", "event": "csrf_rejected", "outcome": "denied", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login", "status": 400}
+{"timestamp": "2026-12-06T00:11:51.223648+00:00", "event": "csrf_rejected", "outcome": "denied", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login", "status": 400}
+{"timestamp": "2026-12-06T00:11:51.742201+00:00", "event": "csrf_rejected", "outcome": "denied", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login", "status": 400}
+{"timestamp": "2026-12-06T00:11:52.284496+00:00", "event": "csrf_rejected", "outcome": "denied", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login", "status": 400}
+{"timestamp": "2026-12-06T00:11:52.968061+00:00", "event": "csrf_rejected", "outcome": "denied", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login", "status": 400}
+{"timestamp": "2026-12-06T00:11:53.686214+00:00", "event": "csrf_rejected", "outcome": "denied", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login", "status": 400}
+{"timestamp": "2026-12-06T00:11:54.440906+00:00", "event": "csrf_rejected", "outcome": "denied", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login", "status": 400}
+{"timestamp": "2026-12-06T00:11:55.232294+00:00", "event": "csrf_rejected", "outcome": "denied", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login", "status": 400}
+{"timestamp": "2026-12-06T00:11:55.919342+00:00", "event": "csrf_rejected", "outcome": "denied", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login", "status": 400}
+{"timestamp": "2026-12-06T00:11:56.631672+00:00", "event": "csrf_rejected", "outcome": "denied", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login", "status": 400}
+{"timestamp": "2026-12-06T00:11:57.557607+00:00", "event": "csrf_rejected", "outcome": "denied", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login", "status": 400}
+{"timestamp": "2026-12-06T00:11:58.439991+00:00", "event": "csrf_rejected", "outcome": "denied", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login", "status": 400}
+{"timestamp": "2026-12-06T00:11:59.237678+00:00", "event": "csrf_rejected", "outcome": "denied", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login", "status": 400}
+{"timestamp": "2026-12-06T00:12:00.060821+00:00", "event": "csrf_rejected", "outcome": "denied", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login", "status": 400}
+{"timestamp": "2026-12-06T00:12:01.081688+00:00", "event": "csrf_rejected", "outcome": "denied", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login", "status": 400}
+{"timestamp": "2026-12-06T00:12:02.137042+00:00", "event": "csrf_rejected", "outcome": "denied", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login", "status": 400}
+{"timestamp": "2026-12-06T00:12:03.227622+00:00", "event": "csrf_rejected", "outcome": "denied", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login", "status": 400}
+{"timestamp": "2026-12-06T00:12:04.353393+00:00", "event": "csrf_rejected", "outcome": "denied", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login", "status": 400}
+{"timestamp": "2026-12-06T00:12:05.319593+00:00", "event": "csrf_rejected", "outcome": "denied", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login", "status": 400}
+{"timestamp": "2026-12-06T00:12:06.312955+00:00", "event": "csrf_rejected", "outcome": "denied", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login", "status": 400}
+{"timestamp": "2026-12-06T00:12:07.537331+00:00", "event": "csrf_rejected", "outcome": "denied", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login", "status": 400}
+{"timestamp": "2026-12-06T00:12:08.583695+00:00", "event": "csrf_rejected", "outcome": "denied", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login", "status": 400}
+{"timestamp": "2026-12-06T00:12:09.875741+00:00", "event": "csrf_rejected", "outcome": "denied", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login", "status": 400}
+{"timestamp": "2026-12-06T00:12:11.200256+00:00", "event": "csrf_rejected", "outcome": "denied", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login", "status": 400}
+{"timestamp": "2026-12-06T00:12:12.562246+00:00", "event": "csrf_rejected", "outcome": "denied", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login", "status": 400}
+{"timestamp": "2026-12-06T00:12:13.723971+00:00", "event": "csrf_rejected", "outcome": "denied", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login", "status": 400}
+{"timestamp": "2026-12-06T00:12:15.150212+00:00", "event": "csrf_rejected", "outcome": "denied", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login", "status": 400}
+{"timestamp": "2026-12-06T00:12:16.366822+00:00", "event": "csrf_rejected", "outcome": "denied", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login", "status": 400}
+{"timestamp": "2026-12-06T00:12:17.909806+00:00", "event": "csrf_rejected", "outcome": "denied", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login", "status": 400}
+{"timestamp": "2026-12-06T00:12:19.132434+00:00", "event": "csrf_rejected", "outcome": "denied", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login", "status": 400}
+{"timestamp": "2026-12-06T00:12:20.691610+00:00", "event": "csrf_rejected", "outcome": "denied", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login", "status": 400}
+{"timestamp": "2026-12-06T00:12:22.017697+00:00", "event": "csrf_rejected", "outcome": "denied", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login", "status": 400}
+{"timestamp": "2026-12-06T00:12:23.642931+00:00", "event": "csrf_rejected", "outcome": "denied", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login", "status": 400}
+{"timestamp": "2026-12-06T00:12:25.024870+00:00", "event": "csrf_rejected", "outcome": "denied", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login", "status": 400}
+{"timestamp": "2026-12-06T00:12:26.715480+00:00", "event": "csrf_rejected", "outcome": "denied", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login", "status": 400}
+{"timestamp": "2026-12-06T00:12:28.154784+00:00", "event": "csrf_rejected", "outcome": "denied", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login", "status": 400}
+{"timestamp": "2026-12-06T00:12:29.911795+00:00", "event": "csrf_rejected", "outcome": "denied", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login", "status": 400}
+{"timestamp": "2026-12-06T00:12:31.704447+00:00", "event": "csrf_rejected", "outcome": "denied", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login", "status": 400}
+{"timestamp": "2026-12-06T00:12:33.536597+00:00", "event": "csrf_rejected", "outcome": "denied", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login", "status": 400}
+{"timestamp": "2026-12-06T00:12:35.405519+00:00", "event": "csrf_rejected", "outcome": "denied", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login", "status": 400}
+{"timestamp": "2026-12-06T00:12:36.990384+00:00", "event": "csrf_rejected", "outcome": "denied", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login", "status": 400}
+{"timestamp": "2026-12-06T00:12:38.603406+00:00", "event": "csrf_rejected", "outcome": "denied", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login", "status": 400}
+{"timestamp": "2026-12-06T00:12:40.567326+00:00", "event": "csrf_rejected", "outcome": "denied", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login", "status": 400}
+{"timestamp": "2026-12-06T00:12:42.567788+00:00", "event": "csrf_rejected", "outcome": "denied", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login", "status": 400}
+{"timestamp": "2026-12-06T00:12:44.619559+00:00", "event": "csrf_rejected", "outcome": "denied", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login", "status": 400}
+{"timestamp": "2026-12-06T00:12:46.322992+00:00", "event": "csrf_rejected", "outcome": "denied", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login", "status": 400}
+{"timestamp": "2026-12-06T00:12:48.070934+00:00", "event": "csrf_rejected", "outcome": "denied", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login", "status": 400}
+{"timestamp": "2026-12-06T00:12:50.200580+00:00", "event": "csrf_rejected", "outcome": "denied", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login", "status": 400}
+{"timestamp": "2026-12-06T00:12:52.002466+00:00", "event": "csrf_rejected", "outcome": "denied", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login", "status": 400}
+{"timestamp": "2026-12-06T00:12:54.198082+00:00", "event": "csrf_rejected", "outcome": "denied", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login", "status": 400}
+{"timestamp": "2026-12-06T00:12:56.054043+00:00", "event": "csrf_rejected", "outcome": "denied", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login", "status": 400}
+{"timestamp": "2026-12-06T00:12:58.315973+00:00", "event": "csrf_rejected", "outcome": "denied", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login", "status": 400}
+{"timestamp": "2026-12-06T00:13:00.257204+00:00", "event": "csrf_rejected", "outcome": "denied", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login", "status": 400}
+{"timestamp": "2026-12-06T00:13:02.165182+00:00", "event": "csrf_rejected", "outcome": "denied", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login", "status": 400}
+{"timestamp": "2026-12-06T00:13:04.522067+00:00", "event": "csrf_rejected", "outcome": "denied", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login", "status": 400}
+{"timestamp": "2026-12-06T00:13:06.915093+00:00", "event": "csrf_rejected", "outcome": "denied", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login", "status": 400}
+{"timestamp": "2026-12-06T00:13:09.344514+00:00", "event": "csrf_rejected", "outcome": "denied", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login", "status": 400}
+{"timestamp": "2026-12-06T00:13:11.810026+00:00", "event": "csrf_rejected", "outcome": "denied", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login", "status": 400}
+{"timestamp": "2026-12-06T00:13:13.891790+00:00", "event": "csrf_rejected", "outcome": "denied", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login", "status": 400}
+{"timestamp": "2026-12-06T00:13:16.424784+00:00", "event": "csrf_rejected", "outcome": "denied", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login", "status": 400}
+{"timestamp": "2026-12-06T00:13:18.561549+00:00", "event": "csrf_rejected", "outcome": "denied", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login", "status": 400}
+{"timestamp": "2026-12-06T00:13:20.722907+00:00", "event": "csrf_rejected", "outcome": "denied", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login", "status": 400}
+{"timestamp": "2026-12-06T00:13:23.350359+00:00", "event": "csrf_rejected", "outcome": "denied", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login", "status": 400}
+{"timestamp": "2026-12-06T00:13:26.013766+00:00", "event": "csrf_rejected", "outcome": "denied", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login", "status": 400}
+{"timestamp": "2026-12-06T00:13:28.713818+00:00", "event": "csrf_rejected", "outcome": "denied", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login", "status": 400}
+{"timestamp": "2026-12-06T00:13:30.990080+00:00", "event": "csrf_rejected", "outcome": "denied", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login", "status": 400}
+{"timestamp": "2026-12-06T00:13:33.754926+00:00", "event": "csrf_rejected", "outcome": "denied", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login", "status": 400}
+{"timestamp": "2026-12-06T00:13:36.086891+00:00", "event": "csrf_rejected", "outcome": "denied", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login", "status": 400}
+{"timestamp": "2026-12-06T00:13:38.917216+00:00", "event": "csrf_rejected", "outcome": "denied", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login", "status": 400}
+{"timestamp": "2026-12-06T00:13:41.307116+00:00", "event": "csrf_rejected", "outcome": "denied", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login", "status": 400}
+{"timestamp": "2026-12-06T00:13:43.719713+00:00", "event": "csrf_rejected", "outcome": "denied", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login", "status": 400}
+{"timestamp": "2026-12-06T00:13:46.652928+00:00", "event": "csrf_rejected", "outcome": "denied", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login", "status": 400}
+{"timestamp": "2026-12-06T00:13:49.615762+00:00", "event": "csrf_rejected", "outcome": "denied", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login", "status": 400}
+{"timestamp": "2026-12-06T00:13:52.115192+00:00", "event": "csrf_rejected", "outcome": "denied", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login", "status": 400}
+{"timestamp": "2026-12-06T00:13:55.143933+00:00", "event": "csrf_rejected", "outcome": "denied", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login", "status": 400}
+{"timestamp": "2026-12-06T00:13:58.212064+00:00", "event": "csrf_rejected", "outcome": "denied", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login", "status": 400}
+{"timestamp": "2026-12-06T00:14:01.313097+00:00", "event": "csrf_rejected", "outcome": "denied", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login", "status": 400}
+{"timestamp": "2026-12-06T00:14:03.925340+00:00", "event": "csrf_rejected", "outcome": "denied", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login", "status": 400}
+{"timestamp": "2026-12-06T00:14:07.091766+00:00", "event": "csrf_rejected", "outcome": "denied", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login", "status": 400}
+{"timestamp": "2026-12-06T00:14:09.760354+00:00", "event": "csrf_rejected", "outcome": "denied", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login", "status": 400}
+{"timestamp": "2026-12-06T00:14:12.994270+00:00", "event": "csrf_rejected", "outcome": "denied", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login", "status": 400}
+{"timestamp": "2026-12-06T00:14:15.715694+00:00", "event": "csrf_rejected", "outcome": "denied", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login", "status": 400}
+{"timestamp": "2026-12-06T00:14:18.465285+00:00", "event": "csrf_rejected", "outcome": "denied", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login", "status": 400}
+{"timestamp": "2026-12-06T00:14:21.794760+00:00", "event": "csrf_rejected", "outcome": "denied", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login", "status": 400}
+{"timestamp": "2026-12-06T00:14:25.162768+00:00", "event": "csrf_rejected", "outcome": "denied", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "login", "status": 400}
+{"timestamp": "2026-12-06T00:51:24.066127+00:00", "event": "login", "outcome": "success", "user_id": "12", "role": "patient", "source_ip": "127.0.0.1", "endpoint": "login"}
+{"timestamp": "2026-12-06T01:06:33.773441+00:00", "event": "session_invalid_or_expired", "outcome": "denied", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "patient"}
+{"timestamp": "2026-12-06T01:06:55.056381+00:00", "event": "session_invalid_or_expired", "outcome": "denied", "user_id": null, "role": null, "source_ip": "127.0.0.1", "endpoint": "doctor"}
+{"timestamp": "2026-12-06T01:07:16.520060+00:00", "event": "login", "outcome": "success", "user_id": "12", "role": "patient", "source_ip": "127.0.0.1", "endpoint": "login"}
+{"timestamp": "2026-12-06T01:08:45.880964+00:00", "event": "login", "outcome": "success", "user_id": "12", "role": "patient", "source_ip": "127.0.0.1", "endpoint": "login"}

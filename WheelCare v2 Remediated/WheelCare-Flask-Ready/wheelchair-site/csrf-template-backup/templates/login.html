@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Log in | WheelCare</title><link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body>
+<header class="site-header"><div class="container nav-wrap"><a class="brand" href="{{ url_for('home') }}"><span class="brand-icon" aria-hidden="true">✚</span><span>Wheel<span class="brand-accent">Care</span><small>GENERAL HOSPITAL</small></span></a><nav class="auth-actions" aria-label="Account navigation"><a class="btn btn-outline" href="{{ url_for('home') }}">Home</a><a class="btn btn-primary" href="{{ url_for('register') }}">Register →</a></nav></div></header>
+<main class="auth-page"><section class="auth-card" aria-labelledby="login-heading"><span class="eyebrow">WELCOME BACK</span><h1 id="login-heading">Log in to WheelCare</h1><p class="auth-intro">Access your wheelchair requests and rental updates. Hospital staff can use their assigned accounts.</p>
+{% with messages = get_flashed_messages(with_categories=true) %}
+    {% if messages %}
+        {% for category, message in messages %}
+            <p class="form-notice" role="status">
+                {{ message }}
+            </p>
+        {% endfor %}
+    {% endif %}
+{% endwith %}
+<form action="{{ url_for('login') }}" method="POST">
+
+    <label for="email">Email address</label>
+    <input
+        id="email"
+        name="email"
+        type="email"
+        autocomplete="email"
+        placeholder="you@example.com"
+        required
+    >
+
+    <label for="password">Password</label>
+    <input
+        id="password"
+        name="password"
+        type="password"
+        autocomplete="current-password"
+        required
+    >
+
+    <button type="submit" class="btn btn-primary auth-submit">
+        Log in →
+    </button>
+
+</form>
+
+<p class="auth-switch">New to WheelCare? <a href="{{ url_for('register') }}">Create a patient account</a></p></section></main>
+<footer><div class="container footer-inner"><span>© 2026 WheelCare · General Hospital</span><span>Hospital Wheelchair Rental System</span></div></footer>
+</body></html>
